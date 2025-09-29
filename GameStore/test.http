@@ -1,0 +1,26 @@
+GET http://localhost:5182/games
+
+###
+POST http://localhost:5182/games
+Content-Type: application/json
+
+{
+    "Name": "Mine",
+    "Genre": "Kids",
+    "Price": 19.99,
+    "ReleaseDate": "2011-11-18"
+}
+
+###
+PUT http://localhost:5182/games/3
+Content-Type: application/json
+
+  {
+    "Name": "Test",
+    "Genre": "Figting",
+    "Price": 99.99,
+    "ReleaseDate": "2022-09-27"
+  }
+
+###
+DELETE http://localhost:5182/games/1
